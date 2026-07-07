@@ -11,6 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/oazevedolucas)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tecnologia.lucasazevedo@gmail.com)
 ![Location](https://img.shields.io/badge/Andradina,%20SP%20–%20Brazil-2ecc71?style=for-the-badge&logo=googlemaps&logoColor=white)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@oemergentee)
 
 </div>
 
